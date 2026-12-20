@@ -1,5 +1,5 @@
-# CAD and mechanical design
+# CAD documentation
 
-The team's final robot used a reinforced 15 × 12.5 cm base made with crossed layers of cardboard and polypropylene board, wider rear wheel spacing, and laser-cut acrylic wheels wrapped in grip mat.
+Images here are extracted from the project report, including CAD renderings and technical drawings. They are **raster exports**, not native editable CAD models. Obtain the original CAD source files from the team before claiming the models are editable or reproducible.
 
-The project archive contains extracted CAD rendering and technical drawing **images**. These are not native editable CAD source files. Original CAD source models were not provided.
+![Isometric CAD render](../assets/cad-isometric.png)

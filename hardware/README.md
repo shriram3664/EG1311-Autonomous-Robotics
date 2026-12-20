@@ -1,9 +1,7 @@
 # Electronics and power
 
-The robot used an Arduino, three drive motors, an ultrasonic distance sensor, a servo catapult, a 9 V Arduino battery, and a separate six-AA motor battery pack.
+The project used an Arduino, three DC drive motors, an ultrasonic distance sensor, a servo-operated catapult, a 9 V Arduino supply and a separate six-AA motor battery pack. The report does not establish a complete text-based pinout or exact driver model; refer to the embedded Tinkercad schematic and original team source files before recreating the circuit.
 
-## Key failure and fix
+The initial attempt to run the Arduino and three motors from one 9 V battery failed under real load despite working in Tinkercad. Splitting the motor and controller supplies resolved the observed issue. Avoid assuming an ideal simulated battery represents actual high-current motor behavior.
 
-A single 9 V battery could not reliably supply the Arduino and motors under physical load, although the Tinkercad simulation appeared functional. Splitting the supplies restored motor operation. This illustrates the impact of motor startup current and battery internal resistance.
-
-The exact motor-driver model and pin mapping have **not** been verified. The original report's schematic image is included in the local project archive, pending upload.
+![Circuit diagram](tinkercad-schematic.png)

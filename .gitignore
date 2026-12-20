@@ -1,3 +1,4 @@
+# Local editor and build artifacts
 .vscode/
 .idea/
 *.tmp
